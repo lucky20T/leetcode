@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/lucky20T/leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/lucky20T/leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/lucky20T/leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
+| [2951-find-the-peaks](https://github.com/lucky20T/leetcode/tree/master/2951-find-the-peaks) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -55,4 +56,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/lucky20T/leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
+## Enumeration
+|  |
+| ------- |
+| [2951-find-the-peaks](https://github.com/lucky20T/leetcode/tree/master/2951-find-the-peaks) |
 <!---LeetCode Topics End-->
