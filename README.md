@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/lucky20T/leetcode/tree/master/0050-powx-n) |
 | [3894-traffic-signal-color](https://github.com/lucky20T/leetcode/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
@@ -62,4 +63,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2951-find-the-peaks](https://github.com/lucky20T/leetcode/tree/master/2951-find-the-peaks) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/lucky20T/leetcode/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
